@@ -1,0 +1,52 @@
+# Environment & secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Streamlit cache
+.streamlit/
+
+# Project runtime artifacts
+posted/*
+!posted/.gitkeep
+queue/*
+!queue/.gitkeep
+assets/*.db
+worker_history.log
+worker.log
+*.log
+
+# Data files (recorded gestures — large and personal)
+data/human_raw.json
+data/human_library.json
+
+# Browser profiles (large binary blobs, session-specific)
+engine/tiktok_profile/
+engine/backup tiktok/
+assets/firefox_profiles/
+
+# Debug screenshots generated on upload failure
+engine/debug_error_*.png
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+notes.md

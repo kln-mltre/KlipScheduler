@@ -1,0 +1,6 @@
+groq
+playwright
+pynput
+python-dotenv
+streamlit
+streamlit_calendar
